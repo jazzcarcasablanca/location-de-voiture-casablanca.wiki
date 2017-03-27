@@ -1,0 +1,5 @@
+Optons pour la/ [location voiture](https://plus.google.com/u/0/b/116148919450581102586/+JazzcarNet)/, restons ami avec l’environnement !
+Chaque société de #location de #voiture élimine des rues 10 véhicules de particuliers. Multiplions-le par les milliers de voitures de notre flotte et vous verrez que nous parlons d’un chiffre très important.
+location de voiture - #casablanca
+Une étude dit que que 15 % des gens questionnés adoptera la location de voiture comme moyen de transport quotidien. Pourquoi acheter une voiture si tu peux obtenir une voiture de location avec un plein de carburant gratuit. Et vous, vous en dites quoi ?
+Après avoir calculé le kilométrage de nos [location de voiture](http://www.jazzcar.net)sur une année, 90 % de nos clients ont parcouru 8800 kilomètres ou moins par an. Cela se traduit dans plus de 121 millions de litres de pétrole qui restent sous terre, ou 829 litres économisés par client de #Jazzcar.
